@@ -42,27 +42,88 @@
 * (gyro:bool (false) 端末の向きに応じた重力を設定するか 動作未検証)
 
 ### 'circle'
+* name
+* x
+* y
+* radius
 
 ### 'rectangle'
+* name
+* x
+* y
+* width
+* height
 
 ### 'polygon'
+* name
+* x
+* y
+* sides
+* radius
 
 ### 'trapezoid'
+* name
+* x
+* y
+* width
+* height
+* slope
 
 ### 'car'
+* name
+* x
+* y
+* width
+* height
+* wheelSize
 
 ### 'stack'
+* name
+* x
+* y
+* columns
+* rows
 
 ### 'pyramid'
+* name
+* x
+* y
+* columns
+* rows
+* elementType
 
 ### 'chain'
+* name
+* x
+* y
+* columns
+* elementType
 
 ### 'slingshot'
+* name
+* x
+* y
 
 ### 'text'
+* name
+* x
+* y
+* color
+* value
 
 ### 'constraint'
+* name
+* x
+* y
+* targetObject
 
 ### オプション
+* isStatic
+* density
+* friction
+* frictionAir
+* restitution
+* angle
+* image
 
 ### パラメータの継承
