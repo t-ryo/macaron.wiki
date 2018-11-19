@@ -46,7 +46,7 @@
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
-* radius:int 半径
+* radius:Number 半径
 
 ### 'rectangle'
 四角オブジェクト
