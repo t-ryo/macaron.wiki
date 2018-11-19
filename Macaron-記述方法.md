@@ -109,7 +109,7 @@
 * elementType オブジェクトの種類 'circle', 'rectangle', "ellipse"
 
 ### 'slingshot'
-パチンコ, カタパルトオブジェクト
+カタパルトオブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
@@ -161,3 +161,11 @@
   }
 }
 ```  
+
+# ルール
+ルールはJavaScriptで記述する。 
+
+## 注意点
+各オブジェクト(text以外)はobjectMap(辞書)に登録されている。 obejctMap[name]でアクセスできる。  
+textはtextMap(辞書)に登録されている。 textMap[name]でアクセスできる。  
+textの変更をcanvas上に反映するためには、writeAllText()を呼ぶ必要がある。
