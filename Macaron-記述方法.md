@@ -29,53 +29,58 @@
 ## 各オブジェクト 及び world設定 の記述方法
 オブジェクトのパラメータは記述必須。  
 'world'のパラメータとオプションの記述は任意で、記述がなければ初期値になる。
+#### パラメータ
+パラメータ名:型 (初期値) 説明 
 
 ### 'world'
 全体の設定を記述する。  
-各パラメータの記述は任意で、記述がなければ初期値になる。  
-#### パラメータ
-パラメータ名:型 (初期値) 説明  
-* gravity:float (1.0) 重力
-* background:rgba, カラーコード, 色名(string) ('rgba(0, 0, 0, 0)') 背景色
-* wireframes:bool (false) 枠線のみの描画にするか
-* mouse:bool (false) マウス操作を有効にするか
-* (gyro:bool (false) 端末の向きに応じた重力を設定するか 動作未検証)
+各パラメータの記述は任意で、記述がなければ初期値になる。   
+* gravity:Number (1.0) 重力
+* background:rgba, カラーコード, 色名(String) ('rgba(0, 0, 0, 0)') 背景色
+* wireframes:Boolean (false) 枠線のみの描画にするか
+* mouse:Boolean (false) マウス操作を有効にするか
+* (gyro:Boolean (false) 端末の向きに応じた重力を設定するか 動作未検証)
 
 ### 'circle'
-* name
-* x
-* y
-* radius
+円オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* radius:int 半径
 
 ### 'rectangle'
-* name
-* x
-* y
-* width
-* height
+四角オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* width:Number x幅
+* height:Number y幅
 
 ### 'polygon'
-* name
-* x
-* y
-* sides
-* radius
+正多角形オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* sides:Number 辺の数
+* radius:Number 中心座標と辺の距離
 
 ### 'trapezoid'
-* name
-* x
-* y
-* width
-* height
-* slope
+台形オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* width:Number x幅
+* height:Number y幅
+* slope:Number 1-(上辺/下辺)
 
 ### 'car'
-* name
-* x
-* y
-* width
-* height
-* wheelSize
+車オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* width:Number x幅
+* height:Number y幅
+* wheelSize:Number タイヤの半径
 
 ### 'stack'
 * name
@@ -83,6 +88,7 @@
 * y
 * columns
 * rows
+* elementType
 
 ### 'pyramid'
 * name
