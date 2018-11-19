@@ -108,6 +108,15 @@
 * length:Number 繋ぐオブジェクトの数
 * elementType オブジェクトの種類 'circle', 'rectangle', "ellipse"
 
+### 'pendulum'
+振り子オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* columns:Number 振り子の数
+* radius:Number 半径 
+* length:Number 紐の長さ
+
 ### 'slingshot'
 カタパルトオブジェクト
 * name:String 名前束縛
