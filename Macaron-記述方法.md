@@ -129,6 +129,7 @@
 * x:Number x座標
 * y:Number y座標
 * color:String 色 rgba, カラーコード, 色名のいずれかで指定
+* font:String フォント
 * value:String テキスト
 
 ### 'constraint'
