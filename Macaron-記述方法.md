@@ -28,15 +28,15 @@
 
 ## 各オブジェクト 及び world設定 の記述方法
 オブジェクトのパラメータは記述必須。  
-'world'のパラメータとオプションの記述は任意で、記述がなければ初期値になる。
+'world'のパラメータとオプションの記述は任意で、記述がなければ初期値
 #### パラメータ
 パラメータ名:型 (初期値) 説明 
 
 ### 'world'
-全体の設定を記述する。  
-各パラメータの記述は任意で、記述がなければ初期値になる。   
+全体の設定
+各パラメータの記述は任意で、記述がなければ初期値
 * gravity:Number (1.0) 重力
-* background:rgba, カラーコード, 色名(String) ('rgba(0, 0, 0, 0)') 背景色
+* background:String ('rgba(0, 0, 0, 0)') 背景色 rgba, カラーコード, 色名のいずれかで指定
 * wireframes:Boolean (false) 枠線のみの描画にするか
 * mouse:Boolean (false) マウス操作を有効にするか
 * (gyro:Boolean (false) 端末の向きに応じた重力を設定するか 動作未検証)
@@ -71,7 +71,7 @@
 * y:Number 中心y座標
 * width:Number x幅
 * height:Number y幅
-* slope:Number 1-(上辺/下辺)
+* slope:Number 傾斜 1-(上辺/下辺)
 
 ### 'car'
 車オブジェクト
@@ -80,56 +80,84 @@
 * y:Number 中心y座標
 * width:Number x幅
 * height:Number y幅
-* wheelSize:Number タイヤの半径
+* wheelSize:Number 車輪の半径
 
 ### 'stack'
-* name
-* x
-* y
-* columns
-* rows
-* elementType
+'elementType'に指定したオブジェクトを積み重ねる
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* columns:Number 列
+* rows:Number 行
+* elementType:String オブジェクトの種類 'circle', 'rectangle'
 
 ### 'pyramid'
-* name
-* x
-* y
-* columns
-* rows
-* elementType
+'elementType'に指定したオブジェクトを山なりに配置する
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* columns:Number 列
+* rows:Number 行
+* elementType:String オブジェクトの種類 'circle', 'rectangle'
 
 ### 'chain'
-* name
-* x
-* y
-* columns
-* elementType
+'elementType'に指定したオブジェクトを鎖状に繋ぐ
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* length:Number 繋ぐオブジェクトの数
+* elementType オブジェクトの種類 'circle', 'rectangle', "ellipse"
 
 ### 'slingshot'
-* name
-* x
-* y
+パチンコ, カタパルトオブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
 
 ### 'text'
-* name
-* x
-* y
-* color
-* value
+文字列
+* name:String 名前束縛
+* x:Number x座標
+* y:Number y座標
+* color:String 色 rgba, カラーコード, 色名のいずれかで指定
+* value:String テキスト
 
 ### 'constraint'
-* name
-* x
-* y
-* targetObject
+指定した座標と指定したオブジェクトを固定する
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* targetObject:String 生成したオブジェクトのnameで指定  
+複数のオブジェクトからなるオブジェクト(chainなど)はindexが必要 name[index]
 
-### オプション
-* isStatic
-* density
-* friction
-* frictionAir
-* restitution
-* angle
-* image
+## オプション
+各オブジェクトのパラメータに追加で記述可能  
+記述がないものは初期値  
+* isStatic:Boolean (false) 静的オブジェクトにするか
+* density:Number (0.001) 密度
+* friction:Number (0.1) 摩擦係数
+* frictionAir:Number (0.01) 空気抵抗
+* restitution:Number (0) 反発係数
+* angle:Number (0) 角度
+* image:String (null) テクスチャ 現状パス指定
 
-### パラメータの継承
+## パラメータの継承
+キーには上記のオブジェクトの他、すでに定義したオブジェクトを指定できる  
+キーにはnameを記述し、パラメータは差分のみの記述で良い
+
+記述例
+```
+{
+  'rectangle':{
+    'name':'boxA',
+    'x':100,
+    'y':100,
+    'width':100,
+    'height':100
+  },
+  'boxA':{
+  'name':'boxB',
+  'x':200
+  }
+}
+```  
