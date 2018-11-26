@@ -117,6 +117,14 @@
 * radius:Number 半径 
 * length:Number 紐の長さ
 
+### 'cloth'
+布オブジェクト
+* name:String 名前束縛
+* x:Number 中心x座標
+* y:Number 中心y座標
+* width:Number x幅
+* height:Number y幅
+
 ### 'slingshot'
 カタパルトオブジェクト
 * name:String 名前束縛
