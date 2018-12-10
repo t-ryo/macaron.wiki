@@ -39,6 +39,8 @@
 * background:String ('rgba(0, 0, 0, 0)') 背景色 rgba, カラーコード, 色名のいずれかで指定
 * wireframes:Boolean (false) 枠線のみの描画にするか
 * mouse:Boolean (false) マウス操作を有効にするか
+* wall:Boolean (false) 壁を自動生成するか
+* bgm:String (null) bgm ファイル名を指定
 * (gyro:Boolean (false) 端末の向きに応じた重力を設定するか 動作未検証)
 
 ### 'circle'
@@ -136,7 +138,7 @@
 * name:String 名前束縛
 * x:Number x座標
 * y:Number y座標
-* color:String 色 rgba, カラーコード, 色名のいずれかで指定
+* textColor:String 色 rgba, カラーコード, 色名のいずれかで指定
 * font:String フォント
 * value:String テキスト
 
@@ -157,7 +159,10 @@
 * frictionAir:Number (0.01) 空気抵抗
 * restitution:Number (0) 反発係数
 * angle:Number (0) 角度
-* image:String (null) テクスチャ 現状パス指定
+* velocityX:Number (0) x方向の速度
+* velocityY:Number (0) y方向の速度
+* image:String (null) テクスチャ ファイル名を指定
+* color:String (random) 色 rgba, カラーコード, 色名のいずれかで指定
 
 ## パラメータの継承
 キーには上記のオブジェクトの他、すでに定義したオブジェクトを指定できる  
