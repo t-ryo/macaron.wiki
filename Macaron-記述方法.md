@@ -8,18 +8,18 @@
 
 # スタイルシート
 スタイルシートはJSON形式で記述する。  
-キーに オブジェクトの種類 又は 'world'(全体の設定) を指定し、値にパラメータを書く。  
+キーに オブジェクトの種類 又は "world"(全体の設定) を指定し、値にパラメータを書く。  
 記述例
 ```
 {
-  'world':{
-    'gravity':1,
+  "world":{
+    "gravity":1,
     ...
   },
-  'rectangle':{
-    'name':'box',
-    'x':100,
-    'y':100,
+  "rectangle":{
+    "name":"box",
+    "x":100,
+    "y":100,
     ...
   },
   ...
@@ -28,11 +28,11 @@
 
 ## 各オブジェクト 及び world設定 の記述方法
 オブジェクトのパラメータは記述必須。  
-'world'のパラメータとオプションの記述は任意で、記述がなければ初期値
+"world"のパラメータとオプションの記述は任意で、記述がなければ初期値
 #### パラメータ
 パラメータ名:型 (初期値) 説明 
 
-### 'world'
+### "world"
 全体の設定
 各パラメータの記述は任意で、記述がなければ初期値
 * gravity:Number (1.0) 重力
@@ -43,14 +43,14 @@
 * bgm:String (null) bgm ファイル名を指定
 * (gyro:Boolean (false) 端末の向きに応じた重力を設定するか 動作未検証)
 
-### 'circle'
+### "circle"
 円オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
 * radius:Number 半径
 
-### 'rectangle'
+### "rectangle"
 四角オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -58,7 +58,7 @@
 * width:Number x幅
 * height:Number y幅
 
-### 'polygon'
+### "polygon"
 正多角形オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -66,7 +66,7 @@
 * sides:Number 辺の数
 * radius:Number 中心座標と辺の距離
 
-### 'trapezoid'
+### "trapezoid"
 台形オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -75,7 +75,7 @@
 * height:Number y幅
 * slope:Number 傾斜 1-(上辺/下辺)
 
-### 'car'
+### "car"
 車オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -84,33 +84,33 @@
 * height:Number y幅
 * wheelSize:Number 車輪の半径
 
-### 'stack'
-'elementType'に指定したオブジェクトを積み重ねる
+### "stack"
+"elementType"に指定したオブジェクトを積み重ねる
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
 * columns:Number 列
 * rows:Number 行
-* elementType:String オブジェクトの種類 'circle', 'rectangle'
+* elementType:String オブジェクトの種類 "circle", "rectangle"
 
-### 'pyramid'
-'elementType'に指定したオブジェクトを山なりに配置する
+### "pyramid"
+"elementType"に指定したオブジェクトを山なりに配置する
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
 * columns:Number 列
 * rows:Number 行
-* elementType:String オブジェクトの種類 'circle', 'rectangle'
+* elementType:String オブジェクトの種類 "circle", "rectangle"
 
-### 'chain'
-'elementType'に指定したオブジェクトを鎖状に繋ぐ
+### "chain"
+"elementType"に指定したオブジェクトを鎖状に繋ぐ
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
 * length:Number 繋ぐオブジェクトの数
-* elementType オブジェクトの種類 'circle', 'rectangle', "ellipse"
+* elementType オブジェクトの種類 "circle", "rectangle", "ellipse"
 
-### 'pendulum'
+### "pendulum"
 振り子オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -119,7 +119,7 @@
 * radius:Number 半径 
 * length:Number 紐の長さ
 
-### 'cloth'
+### "cloth"
 布オブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -127,13 +127,13 @@
 * width:Number x幅
 * height:Number y幅
 
-### 'slingshot'
+### "slingshot"
 カタパルトオブジェクト
 * name:String 名前束縛
 * x:Number 中心x座標
 * y:Number 中心y座標
 
-### 'text'
+### "text"
 文字列
 * name:String 名前束縛
 * x:Number x座標
@@ -142,7 +142,7 @@
 * font:String フォント
 * value:String テキスト
 
-### 'constraint'
+### "constraint"
 指定した座標と指定したオブジェクトを固定する
 * name:String 名前束縛
 * x:Number 中心x座標
@@ -171,16 +171,16 @@
 記述例
 ```
 {
-  'rectangle':{
-    'name':'boxA',
-    'x':100,
-    'y':100,
-    'width':100,
-    'height':100
+  "rectangle":{
+    "name":"boxA",
+    "x":100,
+    "y":100,
+    "width":100,
+    "height":100
   },
-  'boxA':{
-  'name':'boxB',
-  'x':200
+  "boxA":{
+  "name":"boxB",
+  "x":200
   }
 }
 ```  
